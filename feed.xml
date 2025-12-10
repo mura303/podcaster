@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>English Vocabulary Podcast</title>
+  <link>https://mura303.github.io/podcaster/</link>
+  <atom:link href="https://mura303.github.io/podcaster/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Learn English vocabulary with audio episodes</description>
+  <language>en</language>
+  <itunes:author>mura303</itunes:author>
+  <itunes:email>podcast@example.com</itunes:email>
+  <itunes:category text="Education"/>
+  <itunes:image href="https://mura303.github.io/podcaster/podcast-cover.jpg"/>
+  <itunes:explicit>no</itunes:explicit>
+  <item>
+    <title>Yield - S01E37</title>
+    <itunes:title>Yield - S01E37</itunes:title>
+    <description>Episode: Yield - S01E37</description>
+    <itunes:summary>Episode: Yield - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/yield_S01E37_725641ms.mp3" length="150580" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/yield_S01E37_725641ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:39 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>War - S01E37</title>
+    <itunes:title>War - S01E37</itunes:title>
+    <description>Episode: War - S01E37</description>
+    <itunes:summary>Episode: War - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/war_S01E37_649189ms.mp3" length="145595" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/war_S01E37_649189ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:34 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Wait - for</title>
+    <itunes:title>Wait - for</itunes:title>
+    <description>Episode: Wait - for</description>
+    <itunes:summary>Episode: Wait - for</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/wait_for_S01E36_640515ms.mp3" length="140344" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/wait_for_S01E36_640515ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:58 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Useless - S01E37</title>
+    <itunes:title>Useless - S01E37</itunes:title>
+    <description>Episode: Useless - S01E37</description>
+    <itunes:summary>Episode: Useless - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/useless_S01E37_756381ms.mp3" length="122547" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/useless_S01E37_756381ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:41 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Tragedy - S01E36</title>
+    <itunes:title>Tragedy - S01E36</itunes:title>
+    <description>Episode: Tragedy - S01E36</description>
+    <itunes:summary>Episode: Tragedy - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/tragedy_S01E36_164581ms.mp3" length="268613" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/tragedy_S01E36_164581ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:40 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Survival - S01E36</title>
+    <itunes:title>Survival - S01E36</itunes:title>
+    <description>Episode: Survival - S01E36</description>
+    <itunes:summary>Episode: Survival - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/survival_S01E36_109026ms.mp3" length="142635" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/survival_S01E36_109026ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:36 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Suicide - S01E35</title>
+    <itunes:title>Suicide - S01E35</itunes:title>
+    <description>Episode: Suicide - S01E35</description>
+    <itunes:summary>Episode: Suicide - S01E35</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/suicide_S01E35_1270436ms.mp3" length="98280" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/suicide_S01E35_1270436ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:33 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Subsequent - S01E36</title>
+    <itunes:title>Subsequent - S01E36</itunes:title>
+    <description>Episode: Subsequent - S01E36</description>
+    <itunes:summary>Episode: Subsequent - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/subsequent_S01E36_901943ms.mp3" length="157515" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/subsequent_S01E36_901943ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:06 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Strict - S01E37</title>
+    <itunes:title>Strict - S01E37</itunes:title>
+    <description>Episode: Strict - S01E37</description>
+    <itunes:summary>Episode: Strict - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/strict_S01E37_436645ms.mp3" length="125928" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/strict_S01E37_436645ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:27 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Spread - S01E36</title>
+    <itunes:title>Spread - S01E36</itunes:title>
+    <description>Episode: Spread - S01E36</description>
+    <itunes:summary>Episode: Spread - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/spread_S01E36_160786ms.mp3" length="169443" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/spread_S01E36_160786ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:39 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Sorrow - S01E36</title>
+    <itunes:title>Sorrow - S01E36</itunes:title>
+    <description>Episode: Sorrow - S01E36</description>
+    <itunes:summary>Episode: Sorrow - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/sorrow_S01E36_129755ms.mp3" length="171518" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/sorrow_S01E36_129755ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:37 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Solid - S01E37</title>
+    <itunes:title>Solid - S01E37</itunes:title>
+    <description>Episode: Solid - S01E37</description>
+    <itunes:summary>Episode: Solid - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/solid_S01E37_536995ms.mp3" length="155616" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/solid_S01E37_536995ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:30 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Slightly - S01E36</title>
+    <itunes:title>Slightly - S01E36</itunes:title>
+    <description>Episode: Slightly - S01E36</description>
+    <itunes:summary>Episode: Slightly - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/slightly_S01E36_825074ms.mp3" length="145379" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/slightly_S01E36_825074ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:03 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Shortly - S01E36</title>
+    <itunes:title>Shortly - S01E36</itunes:title>
+    <description>Episode: Shortly - S01E36</description>
+    <itunes:summary>Episode: Shortly - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/shortly_S01E36_432056ms.mp3" length="115662" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/shortly_S01E36_432056ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:50 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Shooting - S01E37</title>
+    <itunes:title>Shooting - S01E37</itunes:title>
+    <description>Episode: Shooting - S01E37</description>
+    <itunes:summary>Episode: Shooting - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/shooting_S01E37_833040ms.mp3" length="130497" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/shooting_S01E37_833040ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:42 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Settle - S01E37</title>
+    <itunes:title>Settle - S01E37</itunes:title>
+    <description>Episode: Settle - S01E37</description>
+    <itunes:summary>Episode: Settle - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/settle_S01E37_199700ms.mp3" length="120453" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/settle_S01E37_199700ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:16 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Seize - S01E36</title>
+    <itunes:title>Seize - S01E36</itunes:title>
+    <description>Episode: Seize - S01E36</description>
+    <itunes:summary>Episode: Seize - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/seize_S01E36_942608ms.mp3" length="125928" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/seize_S01E36_942608ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:08 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Restrain - S01E36</title>
+    <itunes:title>Restrain - S01E36</itunes:title>
+    <description>Episode: Restrain - S01E36</description>
+    <itunes:summary>Episode: Restrain - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/restrain_S01E36_942608ms.mp3" length="117987" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/restrain_S01E36_942608ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:07 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Resolve - S01E37</title>
+    <itunes:title>Resolve - S01E37</itunes:title>
+    <description>Episode: Resolve - S01E37</description>
+    <itunes:summary>Episode: Resolve - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/resolve_S01E37_506089ms.mp3" length="179884" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/resolve_S01E37_506089ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:29 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Resist - S01E36</title>
+    <itunes:title>Resist - S01E36</itunes:title>
+    <description>Episode: Resist - S01E36</description>
+    <itunes:summary>Episode: Resist - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/resist_S01E36_822780ms.mp3" length="122999" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/resist_S01E36_822780ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:02 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Representative - S01E36</title>
+    <itunes:title>Representative - S01E36</itunes:title>
+    <description>Episode: Representative - S01E36</description>
+    <itunes:summary>Episode: Representative - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/representative_S01E36_176760ms.mp3" length="144735" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/representative_S01E36_176760ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:41 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Replace - S01E37</title>
+    <itunes:title>Replace - S01E37</itunes:title>
+    <description>Episode: Replace - S01E37</description>
+    <itunes:summary>Episode: Replace - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/replace_S01E37_321154ms.mp3" length="155607" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/replace_S01E37_321154ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:20 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Replace - S01E36</title>
+    <itunes:title>Replace - S01E36</itunes:title>
+    <description>Episode: Replace - S01E36</description>
+    <itunes:summary>Episode: Replace - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/replace_S01E36_188689ms.mp3" length="158356" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/replace_S01E36_188689ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:44 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Reduce - S01E37</title>
+    <itunes:title>Reduce - S01E37</itunes:title>
+    <description>Episode: Reduce - S01E37</description>
+    <itunes:summary>Episode: Reduce - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/reduce_S01E37_652276ms.mp3" length="151865" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/reduce_S01E37_652276ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:35 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Priority - S01E36</title>
+    <itunes:title>Priority - S01E36</itunes:title>
+    <description>Episode: Priority - S01E36</description>
+    <itunes:summary>Episode: Priority - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/priority_S01E36_109026ms.mp3" length="143053" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/priority_S01E36_109026ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:35 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Prefer - S01E36</title>
+    <itunes:title>Prefer - S01E36</itunes:title>
+    <description>Episode: Prefer - S01E36</description>
+    <itunes:summary>Episode: Prefer - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/prefer_S01E36_424132ms.mp3" length="118383" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/prefer_S01E36_424132ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:49 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Predict - S01E36</title>
+    <itunes:title>Predict - S01E36</itunes:title>
+    <description>Episode: Predict - S01E36</description>
+    <itunes:summary>Episode: Predict - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/predict_S01E36_226476ms.mp3" length="105384" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/predict_S01E36_226476ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:45 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Pleasure - S01E37</title>
+    <itunes:title>Pleasure - S01E37</itunes:title>
+    <description>Episode: Pleasure - S01E37</description>
+    <itunes:summary>Episode: Pleasure - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/pleasure_S01E37_353812ms.mp3" length="136776" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/pleasure_S01E37_353812ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:21 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>On - the</title>
+    <itunes:title>On - the</itunes:title>
+    <description>Episode: On - the</description>
+    <itunes:summary>Episode: On - the</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/on_the_other_hand_S01E36_992492ms.mp3" length="242016" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/on_the_other_hand_S01E36_992492ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:12 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Modify - S01E37</title>
+    <itunes:title>Modify - S01E37</itunes:title>
+    <description>Episode: Modify - S01E37</description>
+    <itunes:summary>Episode: Modify - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/modify_S01E37_223597ms.mp3" length="214584" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/modify_S01E37_223597ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:18 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Modify - S01E36</title>
+    <itunes:title>Modify - S01E36</itunes:title>
+    <description>Episode: Modify - S01E36</description>
+    <itunes:summary>Episode: Modify - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/modify_S01E36_885093ms.mp3" length="129912" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/modify_S01E36_885093ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:05 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Maintain - S01E37</title>
+    <itunes:title>Maintain - S01E37</itunes:title>
+    <description>Episode: Maintain - S01E37</description>
+    <itunes:summary>Episode: Maintain - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/maintain_S01E37_633132ms.mp3" length="141800" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/maintain_S01E37_633132ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:32 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Inferior - S01E36</title>
+    <itunes:title>Inferior - S01E36</itunes:title>
+    <description>Episode: Inferior - S01E36</description>
+    <itunes:summary>Episode: Inferior - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/inferior_S01E36_603812ms.mp3" length="107266" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/inferior_S01E36_603812ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:53 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Honor - S01E36</title>
+    <itunes:title>Honor - S01E36</itunes:title>
+    <description>Episode: Honor - S01E36</description>
+    <itunes:summary>Episode: Honor - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/honor_S01E36_180548ms.mp3" length="105616" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/honor_S01E36_180548ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:42 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Habit - S01E36</title>
+    <itunes:title>Habit - S01E36</itunes:title>
+    <description>Episode: Habit - S01E36</description>
+    <itunes:summary>Episode: Habit - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/habit_S01E36_1047338ms.mp3" length="129066" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/habit_S01E36_1047338ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:13 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Global - S01E37</title>
+    <itunes:title>Global - S01E37</itunes:title>
+    <description>Episode: Global - S01E37</description>
+    <itunes:summary>Episode: Global - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/global_S01E37_652276ms.mp3" length="147685" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/global_S01E37_652276ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:36 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Fix - S01E37</title>
+    <itunes:title>Fix - S01E37</itunes:title>
+    <description>Episode: Fix - S01E37</description>
+    <itunes:summary>Episode: Fix - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/fix_S01E37_682723ms.mp3" length="129456" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/fix_S01E37_682723ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:37 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>First - of</title>
+    <itunes:title>First - of</itunes:title>
+    <description>Episode: First - of</description>
+    <itunes:summary>Episode: First - of</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/first_of_all_S01E36_311812ms.mp3" length="175870" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/first_of_all_S01E36_311812ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:46 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Exhaust - S01E36</title>
+    <itunes:title>Exhaust - S01E36</itunes:title>
+    <description>Episode: Exhaust - S01E36</description>
+    <itunes:summary>Episode: Exhaust - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/exhaust_S01E36_586127ms.mp3" length="101616" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/exhaust_S01E36_586127ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:51 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Except - for</title>
+    <itunes:title>Except - for</itunes:title>
+    <description>Episode: Except - for</description>
+    <itunes:summary>Episode: Except - for</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/except_for_S01E36_633299ms.mp3" length="140575" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/except_for_S01E36_633299ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:57 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Except - S01E36</title>
+    <itunes:title>Except - S01E36</itunes:title>
+    <description>Episode: Except - S01E36</description>
+    <itunes:summary>Episode: Except - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/except_S01E36_633299ms.mp3" length="131589" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/except_S01E36_633299ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:55 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Effect - S01E36</title>
+    <itunes:title>Effect - S01E36</itunes:title>
+    <description>Episode: Effect - S01E36</description>
+    <itunes:summary>Episode: Effect - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/effect_S01E36_383383ms.mp3" length="217745" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/effect_S01E36_383383ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:47 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Edge - S01E37</title>
+    <itunes:title>Edge - S01E37</itunes:title>
+    <description>Episode: Edge - S01E37</description>
+    <itunes:summary>Episode: Edge - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/edge_S01E37_368368ms.mp3" length="144333" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/edge_S01E37_368368ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:22 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Earnest - S01E37</title>
+    <itunes:title>Earnest - S01E37</itunes:title>
+    <description>Episode: Earnest - S01E37</description>
+    <itunes:summary>Episode: Earnest - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/earnest_S01E37_852642ms.mp3" length="188493" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/earnest_S01E37_852642ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:44 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Duty - S01E37</title>
+    <itunes:title>Duty - S01E37</itunes:title>
+    <description>Episode: Duty - S01E37</description>
+    <itunes:summary>Episode: Duty - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/duty_S01E37_433933ms.mp3" length="115039" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/duty_S01E37_433933ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:25 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Drop - by</title>
+    <itunes:title>Drop - by</itunes:title>
+    <description>Episode: Drop - by</description>
+    <itunes:summary>Episode: Drop - by</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/drop_by_S01E36_810601ms.mp3" length="139545" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/drop_by_S01E36_810601ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:01 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Disappoint - S01E36</title>
+    <itunes:title>Disappoint - S01E36</itunes:title>
+    <description>Episode: Disappoint - S01E36</description>
+    <itunes:summary>Episode: Disappoint - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/disappoint_S01E36_1124248ms.mp3" length="119401" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/disappoint_S01E36_1124248ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:14 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Deposit - S01E37</title>
+    <itunes:title>Deposit - S01E37</itunes:title>
+    <description>Episode: Deposit - S01E37</description>
+    <itunes:summary>Episode: Deposit - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/deposit_S01E37_460251ms.mp3" length="203723" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/deposit_S01E37_460251ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:28 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Delete - S01E36</title>
+    <itunes:title>Delete - S01E36</itunes:title>
+    <description>Episode: Delete - S01E36</description>
+    <itunes:summary>Episode: Delete - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/delete_S01E36_864697ms.mp3" length="93058" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/delete_S01E36_864697ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:04 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Defeat - S01E36</title>
+    <itunes:title>Defeat - S01E36</itunes:title>
+    <description>Episode: Defeat - S01E36</description>
+    <itunes:summary>Episode: Defeat - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/defeat_S01E36_983399ms.mp3" length="148495" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/defeat_S01E36_983399ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:10 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Deceive - S01E37</title>
+    <itunes:title>Deceive - S01E37</itunes:title>
+    <description>Episode: Deceive - S01E37</description>
+    <itunes:summary>Episode: Deceive - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/deceive_S01E37_382424ms.mp3" length="187198" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/deceive_S01E37_382424ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:23 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Confuse - S01E37</title>
+    <itunes:title>Confuse - S01E37</itunes:title>
+    <description>Episode: Confuse - S01E37</description>
+    <itunes:summary>Episode: Confuse - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/confuse_S01E37_728810ms.mp3" length="154566" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/confuse_S01E37_728810ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:40 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Colleague - S01E36</title>
+    <itunes:title>Colleague - S01E36</itunes:title>
+    <description>Episode: Colleague - S01E36</description>
+    <itunes:summary>Episode: Colleague - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/colleague_S01E36_131506ms.mp3" length="127806" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/colleague_S01E36_131506ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:38 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Brilliant - S01E36</title>
+    <itunes:title>Brilliant - S01E36</itunes:title>
+    <description>Episode: Brilliant - S01E36</description>
+    <itunes:summary>Episode: Brilliant - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/brilliant_S01E36_1198864ms.mp3" length="121528" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/brilliant_S01E36_1198864ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:15 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Betray - S01E37</title>
+    <itunes:title>Betray - S01E37</itunes:title>
+    <description>Episode: Betray - S01E37</description>
+    <itunes:summary>Episode: Betray - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/betray_S01E37_399441ms.mp3" length="122784" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/betray_S01E37_399441ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:24 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Behalf - S01E36</title>
+    <itunes:title>Behalf - S01E36</itunes:title>
+    <description>Episode: Behalf - S01E36</description>
+    <itunes:summary>Episode: Behalf - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/behalf_S01E36_789079ms.mp3" length="124040" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/behalf_S01E36_789079ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:00 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Arrival - S01E36</title>
+    <itunes:title>Arrival - S01E36</itunes:title>
+    <description>Episode: Arrival - S01E36</description>
+    <itunes:summary>Episode: Arrival - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/arrival_S01E36_763012ms.mp3" length="127596" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/arrival_S01E36_763012ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:59 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Appearance - S01E37</title>
+    <itunes:title>Appearance - S01E37</itunes:title>
+    <description>Episode: Appearance - S01E37</description>
+    <itunes:summary>Episode: Appearance - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/appearance_S01E37_649189ms.mp3" length="149357" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/appearance_S01E37_649189ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:33 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Alter - S01E37</title>
+    <itunes:title>Alter - S01E37</itunes:title>
+    <description>Episode: Alter - S01E37</description>
+    <itunes:summary>Episode: Alter - S01E37</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/alter_S01E37_305138ms.mp3" length="149553" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/alter_S01E37_305138ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:19 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Alter - S01E36</title>
+    <itunes:title>Alter - S01E36</itunes:title>
+    <description>Episode: Alter - S01E36</description>
+    <itunes:summary>Episode: Alter - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/alter_S01E36_988029ms.mp3" length="193661" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/alter_S01E36_988029ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:09:11 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Affect - S01E36</title>
+    <itunes:title>Affect - S01E36</itunes:title>
+    <description>Episode: Affect - S01E36</description>
+    <itunes:summary>Episode: Affect - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/affect_S01E36_389764ms.mp3" length="186996" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/affect_S01E36_389764ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:48 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Accuse - S01E36</title>
+    <itunes:title>Accuse - S01E36</itunes:title>
+    <description>Episode: Accuse - S01E36</description>
+    <itunes:summary>Episode: Accuse - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/accuse_S01E36_620661ms.mp3" length="215906" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/accuse_S01E36_620661ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:54 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+  <item>
+    <title>Abandon - S01E36</title>
+    <itunes:title>Abandon - S01E36</itunes:title>
+    <description>Episode: Abandon - S01E36</description>
+    <itunes:summary>Episode: Abandon - S01E36</itunes:summary>
+    <enclosure url="https://mura303.github.io/podcaster/mp3/abandon_S01E36_91008ms.mp3" length="103117" type="audio/mpeg"/>
+    <guid>https://mura303.github.io/podcaster/mp3/abandon_S01E36_91008ms.mp3</guid>
+    <pubDate>Tue, 25 Nov 2025 11:08:34 GMT</pubDate>
+    <itunes:duration>00:01:00</itunes:duration>
+  </item>
+</channel>
+</rss>
